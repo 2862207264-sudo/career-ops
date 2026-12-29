@@ -1,0 +1,5 @@
+Adds 99 live public ATS boards discovered through career-ops scans.
+
+- Validated with `node seeds/employers-validate.mjs`
+- Only adds employers/inbox/2026-12-29-2862207264-sudo.ndjson
+- No personal data included.
